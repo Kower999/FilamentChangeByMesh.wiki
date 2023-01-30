@@ -8,8 +8,8 @@ After you copied the script don't forget to restart Cura.
 
 2. To activate script add it through Extensions\Post Processing\Modify G-Code menu.
 
-3. Add script by button and find it by name "Filament Change By Mesh"
+3. Add script by button and find it by name "Filament Change By Mesh".
 
-4. Enable plugin and set your color->mesh pairs corresponding to your needs
+4. Enable plugin and set your color->mesh pairs corresponding to your needs. You can set more than one mesh to same color. Just separate mesh names by comma ","
 
 5. Enjoy multicolored prints with single extruder printers ;)
